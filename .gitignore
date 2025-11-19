@@ -129,6 +129,7 @@ Temporary Items
 ### Other ###
 build/
 .cache/
+coverage*
 
 
 # End of https://www.toptal.com/developers/gitignore/api/c,cmake,ninja,git,macos
