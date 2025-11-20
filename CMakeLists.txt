@@ -2,6 +2,7 @@ cmake_minimum_required(VERSION 3.16)
 project(mocka_proj
   DESCRIPTION "C project integrating cmocka & ninja using submodules"
   LANGUAGES C)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 # Update the submodules
 include(cmake/UpdateSubmodules.cmake)
